@@ -2,5 +2,6 @@ services:
   voice-bot:
     build: .
     container_name: vaishu-voice-bot
+    command: python voice_bot.py
     stdin_open: true
     tty: true
